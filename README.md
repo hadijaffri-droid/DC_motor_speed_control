@@ -54,6 +54,8 @@ To prevent integrator windup and subsequent control saturation oscillations when
 * **Speed Anti-Windup Gain:** $K_{awn} = 50 \cdot K_{Rn}$
 
 ---
+## Simulink Model
+<img width="1821" height="1039" alt="image" src="https://github.com/user-attachments/assets/0453d034-3d53-4b9f-bace-490586e9b31f" />
 
 ## 📈 Performance & Results
 
